@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victoria Chen</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#fffaf7; --card:#ffffff; --ink:#2a1f2d; --muted:#7a6b78; --line:#f0e2dc; --a1:#e0457b; --a2:#f0893c; --body:#4a3d48; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font:16px/1.6 "Space Grotesk", sans-serif; }
+  .wrap { max-width:1100px; margin:0 auto; padding:0 24px; }
+  nav { display:flex; justify-content:space-between; align-items:center; padding:24px 0; }
+  nav .logo { font-weight:700; font-size:20px; }
+  nav a.cta { background:var(--ink); color:var(--bg); padding:10px 18px; border-radius:99px; text-decoration:none; font-weight:500; font-size:14px; }
+  .hero { padding:64px 0 72px; position:relative; display:grid; grid-template-columns:1.4fr 1fr; gap:56px; align-items:center; }
+  .name { font-size:clamp(28px,4vw,40px); font-weight:700; margin-top:20px; letter-spacing:-.01em; }
+  .hero h1 { margin-top:12px; }
+  .photo { position:relative; }
+  .photo::before { content:""; position:absolute; inset:-10px; border-radius:32px; background:linear-gradient(135deg,var(--a1),var(--a2)); transform:rotate(3deg); }
+  .photo img { position:relative; display:block; width:100%; aspect-ratio:4/5; object-fit:cover; object-position:center 20%; border-radius:28px; }
+  @media (max-width:760px) { .hero { grid-template-columns:1fr; gap:40px; } .photo { max-width:320px; margin:0 auto; } }
+  .hero::after { content:""; position:absolute; right:-80px; top:20px; width:420px; height:420px; border-radius:50%; background:radial-gradient(circle,var(--a1) 0%,transparent 65%); opacity:.18; filter:blur(20px); z-index:-1; }
+  .pill { display:inline-block; border:1px solid var(--line); border-radius:99px; padding:6px 14px; font-size:13px; color:var(--muted); }
+  .hero h1 { font-size:clamp(40px,6vw,72px); line-height:1; margin:24px 0; letter-spacing:-.02em; }
+  .grad { background:linear-gradient(90deg,var(--a1),var(--a2)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .hero p { font-size:20px; color:var(--muted); max-width:620px; }
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-bottom:96px; }
+  .stats div { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:24px; }
+  .stats b { font-size:40px; display:block; }
+  .stats span { color:var(--muted); font-size:14px; }
+  h2 { font-size:clamp(32px,5vw,48px); margin-bottom:32px; letter-spacing:-.01em; }
+  section { margin-bottom:96px; }
+  .featured { background:linear-gradient(135deg,#ffe4ec,#fff1e3); border:1px solid var(--line); border-radius:28px; padding:40px; display:grid; grid-template-columns:1.2fr 1fr; gap:40px; margin-bottom:16px; }
+  .featured .label { color:var(--a2); font-size:13px; letter-spacing:.12em; text-transform:uppercase; }
+  .featured h3 { font-size:30px; margin:8px 0 4px; }
+  .featured .date { color:var(--muted); font-size:14px; }
+  .featured ul { list-style:none; display:grid; gap:12px; }
+  .featured li { padding-left:24px; position:relative; color:var(--body); }
+  .featured li::before { content:"→"; position:absolute; left:0; color:var(--a1); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:28px; transition:transform .2s, border-color .2s; }
+  .card:hover { transform:translateY(-4px); border-color:var(--a1); }
+  .card .date { color:var(--muted); font-size:13px; }
+  .card h3 { font-size:20px; margin:8px 0; }
+  .card p { color:var(--body); font-size:15px; }
+  .card, .stats div { box-shadow:0 4px 20px rgba(224,69,123,.06); }
+  .marquee span { background:#fff; }
+  .marquee span.hot { color:#fff; }
+  .marquee { display:flex; flex-wrap:wrap; gap:10px; }
+  .marquee span { border:1px solid var(--line); border-radius:99px; padding:8px 16px; font-size:15px; }
+  .marquee span.hot { background:linear-gradient(90deg,var(--a1),var(--a2)); color:#1a0f14; border:0; font-weight:500; }
+  footer { border-top:1px solid var(--line); padding:72px 0; text-align:center; }
+  footer h2 { margin-bottom:16px; }
+  footer a { color:var(--a2); font-size:20px; }
+  @media (max-width:760px) {
+    .stats { grid-template-columns:1fr 1fr; }
+    .featured { grid-template-columns:1fr; padding:28px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><span class="logo">Victoria Chen<span class="grad">.</span></span><a class="cta" href="#contact">Get in touch</a></nav>
+  <div class="hero">
+    <div class="hero-text">
+      <span class="pill">● MSc Marketing Student @ HKU Business School</span>
+      <div class="name">Victoria Chen</div>
+      <h1>Marketing that <span class="grad">moves people</span> — and product.</h1>
+      <p>I run creator campaigns, read the data behind them, and bring teams and communities together across China, Hong Kong and Canada.</p>
+    </div>
+    <div class="photo"><img src="victoria-chen.jpg" alt="Portrait of Victoria Chen"></div>
+  </div>
+  <div class="stats">
+    <div><b class="grad">250K+</b><span>campaign reach</span></div>
+    <div><b class="grad">40+</b><span>KOL/KOC partners</span></div>
+    <div><b class="grad">2×</b><span>offline sell-out lift</span></div>
+    <div><b class="grad">¥15K</b><span>raised for charity</span></div>
+  </div>
+
+  <section>
+    <h2>Selected work</h2>
+    <div class="featured">
+      <div>
+        <div class="label">Featured</div>
+        <h3>Prada Beauty men's fragrance launch</h3>
+        <div class="date">Product Marketing Intern · L'Oréal · Summer 2025</div>
+      </div>
+      <ul>
+        <li>40+ KOL/KOC collaborations, 250K+ total reach</li>
+        <li>Offline sell-out doubled week over week</li>
+        <li>12 localized assets across WeChat, Weibo, Douyin, RED &amp; Tmall</li>
+        <li>Briefs driven by RED keyword trends and daily sell-out data</li>
+      </ul>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="date">2024 · Origin Fund Management</div><h3>Content &amp; video</h3><p>Edited WeChat articles and supported corporate video production from research to post.</p></div>
+      <div class="card"><div class="date">2022 · Shanghai Yaojing Culture</div><h3>CEO Assistant</h3><p>Mapped team structures and workflows; kept cross-functional projects moving.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Community &amp; leadership</h2>
+    <div class="grid">
+      <div class="card"><div class="date">Sep 2026 – Present</div><h3>HKUBS Student Ambassador</h3><p>Student Ambassador for HKU Business School.</p></div>
+      <div class="card"><div class="date">2023 – 2026</div><h3>UofT Chinese Volunteer Assoc.</h3><p>Staffed and trained 120 volunteers for a 400+ person food festival.</p></div>
+      <div class="card"><div class="date">2020 – 2023</div><h3>BNH Club</h3><p>Co-planned three charity art exhibitions with NGOs and sponsors.</p></div>
+      <div class="card"><div class="date">2023</div><h3>Harvard CAMLab Exhibition</h3><p>Wrote tour scripts and trained international volunteer guides.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Toolkit</h2>
+    <div class="marquee">
+      <span class="hot">KOL Management</span><span class="hot">Market Research</span><span class="hot">Data Analysis</span>
+      <span>Xiaohongshu</span><span>Douyin</span><span>WeChat</span><span>Weibo</span><span>Tmall</span><span>TikTok</span><span>Instagram</span>
+      <span>Google Analytics</span><span>Advanced Excel</span><span>Canva</span><span>Adobe</span><span>Python</span>
+      <span>English</span><span>Mandarin</span><span>Cantonese</span>
+    </div>
+    <p style="color:var(--muted);margin-top:28px">BA, University of Toronto (High Distinction, GPA 3.64) · MSc Marketing, HKU (current, 2026–27) · UChicago MUN Honorable Mention · Fosun Spirit of Community Award</p>
+  </section>
+
+  <footer id="contact">
+    <h2>Let's build something <span class="grad">memorable</span>.</h2>
+    <a href="mailto:vickycshsid@gmail.com">vickycshsid@gmail.com</a>
+  </footer>
+</div>
+</body>
+</html>
